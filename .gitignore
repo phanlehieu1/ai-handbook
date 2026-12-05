@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build & static export
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Generated runtime indexes (rebuilt automatically by build:indexes)
+public/search-index.json
+public/glossary-index.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.env*.local
